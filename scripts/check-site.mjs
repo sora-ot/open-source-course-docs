@@ -84,7 +84,14 @@ const sidebar = JSON.parse(await readFile(join(root, 'docs/.vitepress/sidebar.js
 if (sidebar[0].items.length !== 1 || sidebar[0].items[0].text !== '项目导读') throw new Error('Unexpected MiniMind guide entries')
 if (sidebar.slice(1).some(g => g.items.some(i => i.items))) throw new Error('MiniMind navigation still nests small fragments')
 if (await exists(join(dist, 'resources/minimind/原稿快照'))) throw new Error('Unedited MiniMind snapshots still published')
-for (const part of miniParts) {
+const miniIndex = await readFile(join(root, 'docs/minimind/index.md'), 'utf8')
+const miniNavigation = sidebar.slice(1).flatMap(group => group.items)
+for (const [index, part] of miniParts.entries()) {
+  const route = '/minimind/' + part.slug
+  if (part.number !== index + 1 || !part.title.startsWith(`${String(index + 1).padStart(2, '0')} · `)) throw new Error(`Nonsequential MiniMind number in ${part.slug}`)
+  if (miniPages.find(page => page.route === route)?.title !== part.title) throw new Error(`MiniMind catalog title mismatch in ${part.slug}`)
+  if (miniNavigation.filter(item => item.link === route && item.text === part.title).length !== 1) throw new Error(`MiniMind sidebar title mismatch in ${part.slug}`)
+  if (!miniIndex.includes(`- [${part.title}](${route})`)) throw new Error(`MiniMind overview title mismatch in ${part.slug}`)
   if (!catalog.some(p => p.route === '/minimind/' + part.slug)) throw new Error(`Missing MiniMind part ${part.slug}`)
   const html = await readFile(join(dist, 'minimind', part.slug + '.html'), 'utf8')
   if (html.includes('language-math') || html.includes('data-mml-node="merror"')) throw new Error(`Unrendered or invalid equation in ${part.slug}`)

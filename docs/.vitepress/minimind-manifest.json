@@ -59212,6 +59212,106 @@
       ]
     },
     {
+      "id": "ppo-grpo-gigpo",
+      "title": "PPO、GRPO 与 GiGPO：逐 Token 训练示例",
+      "group": "PPO 采样与训练",
+      "order": 8,
+      "original": "../PPO_GRPO_GiGPO逐Token训练示例.md",
+      "originalSha256": "08a7315c13f37e1043ccccc64ea003e3347cb635acaa4b91e018245e5143971a",
+      "snapshot": "讲义/PPO 采样与训练/PPO_GRPO_GiGPO逐Token训练示例.md",
+      "sha256": "08a7315c13f37e1043ccccc64ea003e3347cb635acaa4b91e018245e5143971a",
+      "bodySha256": "7bb675d7282097b3302fef971187a588d5ba1e816c42b13601b195bc124566aa",
+      "lines": 306,
+      "cleanLines": 306,
+      "edits": 0,
+      "parts": [
+        {
+          "file": "正文/PPO 采样与训练/ppo-grpo-gigpo.md",
+          "slug": "ppo-grpo-gigpo",
+          "title": "63 · PPO、GRPO 与 GiGPO：逐 Token 训练示例",
+          "label": "PPO、GRPO 与 GiGPO：逐 Token 训练示例",
+          "startLine": 1,
+          "endLine": 306,
+          "cleanStartLine": 1,
+          "cleanEndLine": 306,
+          "headings": [
+            {
+              "line": 3,
+              "level": 2,
+              "title": "1. 统一的训练场景",
+              "sourceTitle": "1. 统一的训练场景",
+              "originLine": 3
+            },
+            {
+              "line": 19,
+              "level": 2,
+              "title": "2. 三种算法共享的 Actor Loss",
+              "sourceTitle": "2. 三种算法共享的 Actor Loss",
+              "originLine": 19
+            },
+            {
+              "line": 54,
+              "level": 2,
+              "title": "3. 三种算法如何生成 Advantage 矩阵？",
+              "sourceTitle": "3. 三种算法如何生成 Advantage 矩阵？",
+              "originLine": 54
+            },
+            {
+              "line": 56,
+              "level": 3,
+              "title": "3.1 GRPO：整条轨迹共享一个 Advantage",
+              "sourceTitle": "3.1 GRPO：整条轨迹共享一个 Advantage",
+              "originLine": 56
+            },
+            {
+              "line": 89,
+              "level": 3,
+              "title": "3.2 GiGPO：轨迹级优势 + 步骤级优势",
+              "sourceTitle": "3.2 GiGPO：轨迹级优势 + 步骤级优势",
+              "originLine": 89
+            },
+            {
+              "line": 132,
+              "level": 3,
+              "title": "3.3 PPO：Critic + GAE",
+              "sourceTitle": "3.3 PPO：Critic + GAE",
+              "originLine": 132
+            },
+            {
+              "line": 168,
+              "level": 2,
+              "title": "4. 共享的训练流程图",
+              "sourceTitle": "4. 共享的训练流程图",
+              "originLine": 168
+            },
+            {
+              "line": 185,
+              "level": 2,
+              "title": "5. 以 GRPO 为例：实际计算 12 个 Token 的 Loss",
+              "sourceTitle": "5. 以 GRPO 为例：实际计算 12 个 Token 的 Loss",
+              "originLine": 185
+            },
+            {
+              "line": 227,
+              "level": 2,
+              "title": "6. PyTorch 核心代码",
+              "sourceTitle": "6. PyTorch 核心代码",
+              "originLine": 227
+            },
+            {
+              "line": 293,
+              "level": 2,
+              "title": "7. 核心对比",
+              "sourceTitle": "7. 核心对比",
+              "originLine": 293
+            }
+          ],
+          "sha256": "08a7315c13f37e1043ccccc64ea003e3347cb635acaa4b91e018245e5143971a",
+          "number": 63
+        }
+      ]
+    },
+    {
       "id": "b23",
       "title": "MoE 原理与代码",
       "group": "MoE",
@@ -60934,7 +61034,7 @@
         {
           "file": "正文/MoE/b23-01.md",
           "slug": "b23-01",
-          "title": "63 · MoE：专家路由与 Token 分发",
+          "title": "64 · MoE：专家路由与 Token 分发",
           "label": "MoE：专家路由与 Token 分发",
           "startLine": 2,
           "endLine": 2204,
@@ -61167,12 +61267,12 @@
               "originLine": 2181
             }
           ],
-          "number": 63
+          "number": 64
         },
         {
           "file": "正文/MoE/b23-02.md",
           "slug": "b23-02",
-          "title": "64 · MoE：负载均衡与稀疏计算",
+          "title": "65 · MoE：负载均衡与稀疏计算",
           "label": "MoE：负载均衡与稀疏计算",
           "startLine": 2205,
           "endLine": 5682,
@@ -61727,12 +61827,12 @@
               "originLine": 5642
             }
           ],
-          "number": 64
+          "number": 65
         },
         {
           "file": "正文/MoE/b23-03.md",
           "slug": "b23-03",
-          "title": "65 · MoE 源码：前向计算与梯度路径",
+          "title": "66 · MoE 源码：前向计算与梯度路径",
           "label": "MoE 源码：前向计算与梯度路径",
           "startLine": 5683,
           "endLine": 9728,
@@ -62357,12 +62457,12 @@
               "originLine": 9681
             }
           ],
-          "number": 65
+          "number": 66
         },
         {
           "file": "正文/MoE/b23-04.md",
           "slug": "b23-04",
-          "title": "66 · MoE 源码：辅助损失与训练实现",
+          "title": "67 · MoE 源码：辅助损失与训练实现",
           "label": "MoE 源码：辅助损失与训练实现",
           "startLine": 9729,
           "endLine": 13770,
@@ -62973,7 +63073,7 @@
               "originLine": 13714
             }
           ],
-          "number": 66
+          "number": 67
         }
       ]
     },
@@ -64238,7 +64338,7 @@
         {
           "file": "正文/LoRA/b24-01.md",
           "slug": "b24-01",
-          "title": "67 · LoRA：低秩更新与完整工作流程",
+          "title": "68 · LoRA：低秩更新与完整工作流程",
           "label": "LoRA：低秩更新与完整工作流程",
           "startLine": 2,
           "endLine": 4917,
@@ -64891,12 +64991,12 @@
               "originLine": 4854
             }
           ],
-          "number": 67
+          "number": 68
         },
         {
           "file": "正文/LoRA/b24-02.md",
           "slug": "b24-02",
-          "title": "68 · LoRA 数学：行列式、特征值与坐标变换",
+          "title": "69 · LoRA 数学：行列式、特征值与坐标变换",
           "label": "LoRA 数学：行列式、特征值与坐标变换",
           "startLine": 4918,
           "endLine": 8202,
@@ -65381,12 +65481,12 @@
               "originLine": 8170
             }
           ],
-          "number": 68
+          "number": 69
         },
         {
           "file": "正文/LoRA/b24-03.md",
           "slug": "b24-03",
-          "title": "69 · LoRA 数学：SVD 与低秩因子构造",
+          "title": "70 · LoRA 数学：SVD 与低秩因子构造",
           "label": "LoRA 数学：SVD 与低秩因子构造",
           "startLine": 8203,
           "endLine": 10593,
@@ -65724,7 +65824,7 @@
               "originLine": 10504
             }
           ],
-          "number": 69
+          "number": 70
         }
       ]
     },
@@ -66221,7 +66321,7 @@
         {
           "file": "正文/LoRA/s4859f99c-01.md",
           "slug": "s4859f99c-01",
-          "title": "70 · LoRA 前向、梯度与部署",
+          "title": "71 · LoRA 前向、梯度与部署",
           "label": "LoRA 前向、梯度与部署",
           "startLine": 2,
           "endLine": 3080,
@@ -66783,7 +66883,7 @@
               "originLine": 3049
             }
           ],
-          "number": 70
+          "number": 71
         }
       ]
     },
@@ -67472,7 +67572,7 @@
         {
           "file": "正文/LoRA/b25-01.md",
           "slug": "b25-01",
-          "title": "71 · LoRA 训练代码",
+          "title": "72 · LoRA 训练代码",
           "label": "LoRA 训练代码",
           "startLine": 2,
           "endLine": 4546,
@@ -68258,7 +68358,7 @@
               "originLine": 4442
             }
           ],
-          "number": 71
+          "number": 72
         }
       ]
     }
@@ -68648,6 +68748,13 @@
       "sha256": "8185566a3d6c42a4b2a7c357e6f18e25511c5cc5d885d28516679fd170426697",
       "bytes": 46056,
       "edited": true
+    },
+    {
+      "source": "../PPO_GRPO_GiGPO逐Token训练示例.md",
+      "snapshot": "讲义/PPO 采样与训练/PPO_GRPO_GiGPO逐Token训练示例.md",
+      "sha256": "08a7315c13f37e1043ccccc64ea003e3347cb635acaa4b91e018245e5143971a",
+      "bytes": 9292,
+      "edited": false
     }
   ],
   "codeFiles": [

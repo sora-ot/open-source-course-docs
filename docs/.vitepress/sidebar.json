@@ -642,6 +642,10 @@
         {
           "text": "62 · PPO 训练完整数值例子",
           "link": "/minimind/b22-01"
+        },
+        {
+          "text": "63 · PPO、GRPO 与 GiGPO：逐 Token 训练示例",
+          "link": "/minimind/ppo-grpo-gigpo"
         }
       ]
     },
@@ -650,19 +654,19 @@
       "collapsed": false,
       "items": [
         {
-          "text": "63 · MoE：专家路由与 Token 分发",
+          "text": "64 · MoE：专家路由与 Token 分发",
           "link": "/minimind/b23-01"
         },
         {
-          "text": "64 · MoE：负载均衡与稀疏计算",
+          "text": "65 · MoE：负载均衡与稀疏计算",
           "link": "/minimind/b23-02"
         },
         {
-          "text": "65 · MoE 源码：前向计算与梯度路径",
+          "text": "66 · MoE 源码：前向计算与梯度路径",
           "link": "/minimind/b23-03"
         },
         {
-          "text": "66 · MoE 源码：辅助损失与训练实现",
+          "text": "67 · MoE 源码：辅助损失与训练实现",
           "link": "/minimind/b23-04"
         }
       ]
@@ -672,23 +676,23 @@
       "collapsed": false,
       "items": [
         {
-          "text": "67 · LoRA：低秩更新与完整工作流程",
+          "text": "68 · LoRA：低秩更新与完整工作流程",
           "link": "/minimind/b24-01"
         },
         {
-          "text": "68 · LoRA 数学：行列式、特征值与坐标变换",
+          "text": "69 · LoRA 数学：行列式、特征值与坐标变换",
           "link": "/minimind/b24-02"
         },
         {
-          "text": "69 · LoRA 数学：SVD 与低秩因子构造",
+          "text": "70 · LoRA 数学：SVD 与低秩因子构造",
           "link": "/minimind/b24-03"
         },
         {
-          "text": "70 · LoRA 前向、梯度与部署",
+          "text": "71 · LoRA 前向、梯度与部署",
           "link": "/minimind/s4859f99c-01"
         },
         {
-          "text": "71 · LoRA 训练代码",
+          "text": "72 · LoRA 训练代码",
           "link": "/minimind/b25-01"
         }
       ]
